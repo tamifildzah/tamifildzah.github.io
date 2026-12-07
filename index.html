@@ -13,7 +13,7 @@
 :root{
   color-scheme:light;
   --blue:#08f; --blue-dark:#0070d6;
-  --body:#525252; --ink:#0a0a0a; --line:#edecec; --bg:#f8f8f8; --thumb:#d9d9d9;
+  --body:#525252; --ink:#0a0a0a; --line:#edecec; --bg:#fff; --thumb:#d9d9d9;
   --wrap:1200px;
 }
 *{box-sizing:border-box;min-width:0}
@@ -26,7 +26,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offse
 
 /* ---------- Nav ---------- */
 .nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:51px;position:relative;z-index:5}
-.pill{position:relative;display:flex;align-items:center;height:62px;background:#f8f8f8;border:1px solid #e6e6e6;border-radius:16px;box-shadow:0 4px 4px rgba(0,0,0,.08)}
+.pill{position:relative;display:flex;align-items:center;height:62px;background:#fff;border:1px solid #e6e6e6;border-radius:16px;box-shadow:0 4px 4px rgba(0,0,0,.08)}
 button.copylink,button.who-btn{font:inherit;background:none;border:0;margin:0;cursor:pointer;color:inherit}
 .tool-main{display:flex;align-items:center;gap:22px;height:100%;padding:0 18px 0 20px;font-size:20px;font-weight:500;letter-spacing:.02em;color:var(--ink);border-radius:16px 0 0 16px}
 .tool-ic{display:flex;align-items:center;gap:6px}
@@ -34,20 +34,20 @@ button.copylink,button.who-btn{font:inherit;background:none;border:0;margin:0;cu
 .chev{width:9px;height:6px;flex:none;transition:transform .2s}
 button.copylink{position:relative;display:grid;place-items:center;width:56px;height:100%;border-left:1px solid #e6e6e6;border-radius:0 16px 16px 0;padding:0}
 .copylink img{width:19px;height:19px}
-.tool-main:hover,.copylink:hover{background:#efefef}
+.tool-main:hover,.copylink:hover{background:#f5f5f5}
 .tip{position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;font-size:13px;line-height:1;padding:7px 10px;border-radius:8px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s}
 .tip.on{opacity:1}
 .who{gap:30px;padding:0 14px 0 16px}
 button.who-btn{display:flex;align-items:center;gap:12px;padding:6px 4px;border-radius:10px;font-size:20px;font-weight:500;letter-spacing:.02em;color:var(--ink)}
-.who-btn:hover{background:#efefef}
+.who-btn:hover{background:#f5f5f5}
 .who-btn[aria-expanded=true] .chev{transform:rotate(180deg)}
 .av{width:33px;height:33px;border-radius:50%;display:block}
 .resume{background:var(--blue);color:#f8f8f8;border-radius:10px;padding:14px 20px;font-size:16px;font-weight:600;line-height:1;transition:background .2s}
 .resume:hover{background:var(--blue-dark)}
-.who-menu{position:absolute;top:calc(100% + 10px);left:0;min-width:200px;display:grid;gap:2px;padding:10px 8px;background:#f8f8f8;border:1px solid #e6e6e6;border-radius:16px;box-shadow:0 4px 4px rgba(0,0,0,.08);animation:pop .16s ease-out}
+.who-menu{position:absolute;top:calc(100% + 10px);left:0;min-width:200px;display:grid;gap:2px;padding:10px 8px;background:#fff;border:1px solid #e6e6e6;border-radius:16px;box-shadow:0 4px 4px rgba(0,0,0,.08);animation:pop .16s ease-out}
 .who-menu[hidden]{display:none}
 .who-menu a{display:flex;align-items:center;gap:14px;padding:10px 12px;border-radius:10px;font-size:18px;color:var(--ink);white-space:nowrap}
-.who-menu a:hover{background:#efefef}
+.who-menu a:hover{background:#f5f5f5}
 .who-menu img{width:19px;height:19px}
 @keyframes pop{from{opacity:0;transform:translateY(-4px)}}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:24px;font-weight:600;white-space:nowrap;transition:background .2s,color .2s,transform .2s}
@@ -78,15 +78,15 @@ h1{font:600 clamp(32px,4.2vw,52px)/1.26 "Plus Jakarta Sans",sans-serif;color:#00
 .f-qz{width:330px;margin-top:32px}
 
 /* ---------- Work (Figma 193:10546) ---------- */
-.work{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,844px) minmax(0,1fr);column-gap:24px;padding:80px 0 120px}
+.work{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,844px) minmax(0,1fr);column-gap:24px;padding:80px 0 120px;background:#fff}
 .side{grid-column:1;grid-row:1;align-self:start;position:sticky;top:calc(50vh - 60px);display:flex;flex-direction:column;align-items:flex-start;gap:24px;margin-left:64px;z-index:3}
 .side-link{font:500 21.5px/1 Inter,system-ui,sans-serif;color:var(--ink);background:none;border:0;padding:0;margin:0;cursor:pointer;text-align:left;transition:color .2s}
 .side-link:hover,.side-link[aria-pressed=true]{color:var(--blue)}
 .work-main{grid-column:2;grid-row:1}
 .cases{display:grid;gap:160px}
 .case{display:flex;flex-direction:column;align-items:center;text-align:center;gap:30px;color:inherit}
-.cover{width:100%;border-radius:24px;overflow:hidden;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
-.cover img,.cover video{display:block;width:100%;height:auto;background:#f3f3f3}
+.cover{width:100%;border-radius:24px;overflow:hidden;background:#fff;border:1.4px solid #f1f1f1;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.cover img,.cover video{display:block;width:100%;height:auto;background:#fff}
 a.case:hover .cover{transform:translateY(-6px)}
 a.case:hover h2{color:var(--blue)}
 .case h2{font:600 28px/1.3 "Plus Jakarta Sans",sans-serif;color:var(--ink);margin:0;text-wrap:balance;transition:color .2s}
@@ -97,7 +97,7 @@ a.case:hover h2{color:var(--blue)}
 .explore-empty p{font-size:18px;line-height:1.6;color:var(--body);margin:0}
 @media (max-width:1100px){
   .work{grid-template-columns:minmax(0,1fr);padding:40px max(5vw,20px) 96px}
-  .side{grid-column:1;grid-row:1;top:0;flex-direction:row;justify-content:center;gap:28px;margin:0 0 40px;padding:16px 0;background:var(--bg);width:100%}
+  .side{grid-column:1;grid-row:1;top:0;flex-direction:row;justify-content:center;gap:28px;margin:0 0 40px;padding:16px 0;background:#fff;width:100%}
   .side-link{font-size:17px}
   .work-main{grid-column:1;grid-row:2}
   .cases{gap:96px}
@@ -146,6 +146,8 @@ p.txt{margin:0}
 .ins li{display:grid;gap:6px}
 .dtext{display:grid;gap:16px;align-content:start}
 .wide{width:100%;aspect-ratio:1200/550;margin-top:24px}
+.media-box{background:#fff;border:1.4px solid #f1f1f1;border-radius:24px;overflow:hidden;aspect-ratio:auto}
+.media-box video{display:block;width:100%;height:auto;background:#fff}
 .rped{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,600px);gap:80px;align-items:center;padding-top:104px}
 .tall{aspect-ratio:600/570}
 .pager{display:flex;justify-content:flex-end;padding-top:128px}
@@ -293,7 +295,7 @@ body.on-case .foot{border-top:1px solid var(--line)}
           <div><h2>Making PospayGold registration simple enough to finish</h2><p class="meta">Fintech · UI Mobile · Startup Industry</p></div>
         </a>
         <div class="case">
-          <div class="cover"><img src="media/quartz-cover.webp" alt="Quartz app screens: doomscroll quota, Refine focus games and Rank leaderboard" width="1400" height="823" loading="lazy"></div>
+          <div class="cover"><img src="media/quartz-cover.webp" alt="Quartz app screens: doomscroll quota, Refine focus games and Rank leaderboard" width="1400" height="821" loading="lazy"></div>
           <div><h2>Quartz, train your focus and earn your time back</h2><p class="meta">iOS App · Productivity · Apple Developer Academy</p></div>
         </div>
       </div>
@@ -310,7 +312,7 @@ body.on-case .foot{border-top:1px solid var(--line)}
 <main id="pospaygold" class="cs" hidden>
   <div class="wrap">
     <h1 class="cs-title">Making PospayGold registration simple enough to finish</h1>
-    <div class="ph cs-cover" role="img" aria-label="PospayGold cover image"></div>
+    <div class="cs-cover media-box"><video class="autov" src="media/pospaygold.mp4" poster="media/pospaygold-poster.webp" muted loop playsinline preload="metadata" width="1400" height="820" aria-label="PospayGold registration screens: personal data form, home menu and RPED welcome screen"></video></div>
 
     <div class="ov">
       <div class="ov-col">
@@ -386,7 +388,7 @@ body.on-case .foot{border-top:1px solid var(--line)}
         <h2 class="h2">Create a PospayGold account in three short steps</h2>
         <p class="txt">The old flow asked for name, email, phone number and password on one screen, then an email code. Now it takes three short steps: email, OTP, password. Name and phone number come from the Pospay app. A live password checklist, a resend countdown and a “Change email” link catch typos early.</p>
       </div>
-      <div class="ph wide" role="img" aria-label="Account creation screens"></div>
+      <div class="wide media-box"><video class="autov" src="media/pg-signup.mp4" poster="media/pg-signup-poster.webp" muted loop playsinline preload="none" width="1600" height="900" aria-label="Sign-up flow, before and after: one long form became an email-first step"></video></div>
       <div class="rped">
         <div class="dtext">
           <h2 class="h2">Open an RPED account.</h2>
@@ -406,7 +408,7 @@ body.on-case .foot{border-top:1px solid var(--line)}
         <h2 class="h2">Fewer fields, grouped by topic</h2>
         <p class="txt">Two long scrolling screens became three short ones, one per category. Income is a range dropdown instead of a typed number. KYC fields before and after.</p>
       </div>
-      <div class="ph wide" role="img" aria-label="KYC fields before and after"></div>
+      <div class="wide media-box"><video class="autov" src="media/pg-simplify.mp4" poster="media/pg-simplify-poster.webp" muted loop playsinline preload="none" width="1600" height="900" aria-label="KYC data forms, before and after: fields grouped by topic on shorter screens"></video></div>
     </section>
 
     <section class="sec">
@@ -415,7 +417,7 @@ body.on-case .foot{border-top:1px solid var(--line)}
         <h2 class="h2">Photos that pass the first time</h2>
         <p class="txt">This is the part of the flow with the most visible change. Before, there were five upload rows on one screen with a file-size notice and three consent checkboxes. After, each task has its own screen: KTP photo, selfie with KTP, statement video, and signature. To prevent errors, the new screens show example photos marked correct and incorrect, short instructions, and a note explaining why identity verification is needed.</p>
       </div>
-      <div class="ph wide" role="img" aria-label="Document upload screens"></div>
+      <div class="wide media-box"><video class="autov" src="media/pg-upload.mp4" poster="media/pg-upload-poster.webp" muted loop playsinline preload="none" width="1600" height="900" aria-label="Document upload, before and after: one screen per document with photo examples"></video></div>
     </section>
 
     <section class="sec">
@@ -456,7 +458,7 @@ body.on-case .foot{border-top:1px solid var(--line)}
 
 <script>
 {
-  const vids = [...document.querySelectorAll('.cover video')];
+  const vids = [...document.querySelectorAll('.cover video, video.autov')];
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (still) vids.forEach(v => { v.removeAttribute('autoplay'); v.pause(); });
   else if ('IntersectionObserver' in window) {
